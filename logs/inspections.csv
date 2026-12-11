@@ -1,0 +1,1 @@
+timestamp,verdict,confidence,defect_type,bbox,latency_ms,temp_c,humidity_pct,method,model,cycle_id
